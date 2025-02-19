@@ -26,5 +26,5 @@ The building blocks of unit tests within the unittest module are test cases, whi
 
 To perform a specific test, the TestCase subclass needs to implement a test method that starts with the name test. This identifier is what informs the test runner about which methods represent tests.
 
-Examine the following example for test cases: [View MyFile.py on GitHub](https://github.com/AveragePotat/Python-Basics/blob/1f0b1088b6a926420894e1d4c894d14f5880860a/TestStringMethods.py)
+Examine the following example for test cases: [View TestStringMethod.py](https://github.com/AveragePotat/Python-Basics/blob/1f0b1088b6a926420894e1d4c894d14f5880860a/TestStringMethods.py)
 
