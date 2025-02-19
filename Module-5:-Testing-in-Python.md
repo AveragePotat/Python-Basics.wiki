@@ -22,9 +22,9 @@ Pytests are written with functions that use the operation, assert(). An assert i
 # Unit Tests
 
 ## Test Cases
-The building blocks of unit tests within the unittest module are test cases, which enable developers to run multiple tests at once. To write test cases, developers need to write subclasses of TestCase or use FunctionTestCase. 
+The building blocks of unit tests within the **unittest **module are test cases, which enable developers to run multiple tests at once. To write test cases, developers need to write subclasses of **TestCase** or use **FunctionTestCase**. 
 
-To perform a specific test, the TestCase subclass needs to implement a test method that starts with the name test. This identifier is what informs the test runner about which methods represent tests.
+To perform a specific test, the **TestCase** subclass needs to implement a test method that starts with the name **test**. This identifier is what informs the test runner about which methods represent tests.
 
 Examine the following example for test cases: [View TestStringMethod.py](https://github.com/AveragePotat/Python-Basics/blob/1f0b1088b6a926420894e1d4c894d14f5880860a/TestStringMethods.py)
 
